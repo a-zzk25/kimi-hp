@@ -1,483 +1,506 @@
 
-
 <!DOCTYPE html>
-
 <html lang="ja">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <meta name="theme-color" content="#26372f">
-
 <title>君はどこかで笑っていて♥ＨＰ</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-
 :root {
-
   --green: #26372f;
-
+  --green-light: #354b3e;
   --gold: #c6a76b;
-
-  --cream: #f7f1e7;
-
-  --wine: #632d3b;
-
-  --text: #493c31;
-
+  --gold-light: #e1c994;
+  --ivory: #f7f1e7;
+  --burgundy: #632d3b;
+  --brown: #493c31;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
 
 body {
-
   margin: 0;
-
   background: var(--green);
-
-  color: var(--cream);
-
+  color: var(--ivory);
   font-family: "Noto Serif JP", serif;
-
-}
-
-header {
-
-  text-align: center;
-
-  padding: 35px 15px 20px;
-
-}
-
-.est {
-
-  color: var(--gold);
-
-  font-size: 11px;
-
-  letter-spacing: 4px;
-
-}
-
-h1 {
-
-  font-family: "Noto Serif JP", serif;
-
-  font-size: clamp(23px, 6vw, 35px);
-
-  font-weight: 500;
-
-  line-height: 1.8;
-
-  margin: 18px 0;
-
-}
-
-.subtitle {
-
-  font-family: "Cormorant Garamond", serif;
-
-  color: var(--gold);
-
-  letter-spacing: 4px;
-
-  font-size: 13px;
-
-}
-
-.line {
-
-  width: 85%;
-
-  max-width: 500px;
-
-  height: 1px;
-
-  background: var(--gold);
-
-  margin: 22px auto;
-
-}
-
-nav {
-
-  display: flex;
-
-  justify-content: center;
-
-  flex-wrap: wrap;
-
-  gap: 8px;
-
-  padding: 0 10px 25px;
-
-}
-
-nav button {
-
-  border: 1px solid #a58b5c;
-
-  background: transparent;
-
-  color: var(--cream);
-
-  padding: 9px 14px;
-
-  font-family: "Cormorant Garamond", serif;
-
-  letter-spacing: 1px;
-
-  cursor: pointer;
-
-}
-
-nav button:hover,
-
-nav button.active {
-
-  background: var(--gold);
-
-  color: var(--green);
-
-}
-
-main {
-
-  width: 92%;
-
-  max-width: 760px;
-
-  margin: 0 auto;
-
-}
-
-.page {
-
-  display: none;
-
-  background: var(--cream);
-
-  color: var(--text);
-
-  padding: clamp(22px, 6vw, 45px);
-
-  border: 1px solid var(--gold);
-
-  outline: 1px solid var(--gold);
-
-  outline-offset: 5px;
-
-  margin-bottom: 35px;
-
-  min-height: 300px;
-
-}
-
-.page.active { display: block; }
-
-h2 {
-
-  font-family: "Cormorant Garamond", serif;
-
-  font-size: 32px;
-
-  font-weight: 500;
-
-  text-align: center;
-
-  color: var(--wine);
-
-  letter-spacing: 3px;
-
-  margin: 5px 0;
-
-}
-
-.japanese {
-
-  text-align: center;
-
-  font-size: 12px;
-
-  color: #88745c;
-
-  margin-bottom: 28px;
-
-}
-
-p {
-
-  line-height: 2.1;
-
-  font-size: 14px;
-
-}
-
-.card {
-
-  background: white;
-
-  border: 1px solid #ded2bf;
-
-  padding: 20px;
-
-  margin: 15px 0;
-
-}
-
-.card h3 {
-
-  font-weight: 500;
-
-  color: var(--wine);
-
+  line-height: 2;
 }
 
 a {
-
-  color: var(--wine);
-
+  color: inherit;
+  text-decoration: none;
 }
 
-footer {
-
+/* ヘッダー */
+header {
   text-align: center;
+  padding: 35px 15px 23px;
+  border-bottom: 1px solid var(--gold);
+  background: var(--green);
+}
 
+.header-ornament {
   color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  letter-spacing: 7px;
+}
 
-  padding: 20px 10px 35px;
-
-  font-size: 11px;
-
+.site-title {
+  margin: 8px 0 0;
+  color: var(--gold-light);
+  font-size: clamp(23px, 5vw, 38px);
+  font-weight: 500;
   letter-spacing: 2px;
-
 }
 
-.small {
+.header-subtitle {
+  color: var(--ivory);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 13px;
+  letter-spacing: 5px;
+  margin-top: 5px;
+}
 
-  color: #88745c;
+/* ナビゲーション */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px 28px;
+  padding: 13px 10px;
+  background: #1d2b24;
+  border-bottom: 1px solid #c6a76b70;
+}
 
-  font-size: 11px;
+nav a {
+  color: var(--ivory);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+  transition: color .3s;
+}
 
+nav a:hover {
+  color: var(--gold-light);
+}
+
+/* メインビジュアル */
+.hero {
+  position: relative;
+  min-height: 510px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-
+  padding: 60px 20px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #526453 0%, #35483a 36%, #1d2b24 100%);
+  overflow: hidden;
 }
 
-@media(max-width: 400px) {
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid var(--gold);
+  pointer-events: none;
+}
 
-  nav button {
+.hero::after {
+  content: "✦";
+  position: absolute;
+  top: 32px;
+  color: var(--gold);
+  font-size: 25px;
+}
 
-    padding: 8px 10px;
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
 
-    font-size: 12px;
+.hero-kicker {
+  color: var(--gold-light);
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: 7px;
+  font-size: 16px;
+}
 
+.hero h2 {
+  margin: 24px 0;
+  color: var(--ivory);
+  font-size: clamp(31px, 7vw, 55px);
+  font-weight: 400;
+  line-height: 1.7;
+  text-shadow: 0 3px 15px #00000060;
+}
+
+.hero-line {
+  width: 110px;
+  height: 1px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+.hero-description {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #eee4d2;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 9px 32px;
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: 3px;
+  transition: .3s;
+}
+
+.hero-button:hover {
+  background: var(--gold);
+  color: var(--green);
+}
+
+/* 共通コンテンツ */
+main {
+  width: min(900px, 100%);
+  margin: auto;
+  padding: 30px 18px 65px;
+}
+
+.panel {
+  position: relative;
+  margin: 35px 0;
+  padding: 45px 35px;
+  background: var(--ivory);
+  color: var(--brown);
+  border: 1px solid var(--gold);
+  outline: 1px solid #c6a76b60;
+  outline-offset: 5px;
+  box-shadow: 0 12px 35px #00000020;
+}
+
+.panel::before,
+.panel::after {
+  position: absolute;
+  color: var(--gold);
+  font-size: 22px;
+}
+
+.panel::before {
+  content: "✧";
+  top: 8px;
+  left: 13px;
+}
+
+.panel::after {
+  content: "✧";
+  right: 13px;
+  bottom: 8px;
+}
+
+.section-en {
+  text-align: center;
+  color: var(--burgundy);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  letter-spacing: 6px;
+}
+
+.panel h2 {
+  text-align: center;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 3px 0 0;
+  letter-spacing: 3px;
+}
+
+.divider {
+  width: 90px;
+  height: 1px;
+  background: var(--gold);
+  margin: 22px auto 28px;
+}
+
+.panel p {
+  font-size: 14px;
+  line-height: 2.3;
+}
+
+/* コンテンツカード */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+  margin-top: 25px;
+}
+
+.content-card {
+  padding: 23px 18px;
+  background: #fffdf8;
+  border: 1px solid #c6a76b90;
+  transition: .3s;
+}
+
+.content-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #493c3115;
+}
+
+.card-number {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+}
+
+.content-card h3 {
+  color: var(--burgundy);
+  font-size: 17px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.content-card p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* お知らせ */
+.notice {
+  margin-top: 20px;
+  padding: 18px;
+  border-left: 3px solid var(--gold);
+  background: #eee5d6;
+}
+
+.notice-title {
+  color: var(--burgundy);
+  font-weight: 600;
+}
+
+/* 案内リンク */
+.link-button {
+  display: inline-block;
+  padding: 8px 25px;
+  margin-top: 15px;
+  background: var(--burgundy);
+  color: var(--ivory);
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.link-button:hover {
+  background: var(--green);
+}
+
+/* フッター */
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  border-top: 1px solid var(--gold);
+  background: #1d2b24;
+}
+
+.footer-title {
+  color: var(--gold-light);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+footer p {
+  color: #e6ddce;
+  font-size: 11px;
+  margin: 6px;
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  nav {
+    gap: 5px 16px;
   }
 
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 430px;
+  }
+
+  .panel {
+    padding: 35px 20px;
+    margin: 30px 0;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .panel h2 {
+    font-size: 21px;
+  }
 }
-
 </style>
-
 </head>
 
 <body>
 
 <header>
-
-  <div class="est">✦ OFFICIAL WEBSITE ✦</div>
-
-  <h1>君はどこかで<br>笑っていて♥ＨＰ</h1>
-
-  <div class="subtitle">A PLACE TO REMEMBER</div>
-
-  <div class="line"></div>
-
+  <div class="header-ornament">✦  EST. WITH LOVE  ✦</div>
+  <h1 class="site-title">君はどこかで笑っていて♥ＨＰ</h1>
+  <div class="header-subtitle">WELCOME TO OUR MANOR</div>
 </header>
 
 <nav>
-
-  <button class="active" onclick="showPage('home',this)">HOME</button>
-
-  <button onclick="showPage('about',this)">ABOUT</button>
-
-  <button onclick="showPage('contents',this)">CONTENTS</button>
-
-  <button onclick="showPage('guide',this)">GUIDE</button>
-
-  <button onclick="showPage('rules',this)">RULES</button>
-
-  <button onclick="showPage('contact',this)">CONTACT</button>
-
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#contents">CONTENTS</a>
+  <a href="#guide">GUIDE</a>
+  <a href="#rules">RULES</a>
+  <a href="#contact">CONTACT</a>
 </nav>
+
+<div class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-kicker">✦ WELCOME TO OUR WORLD ✦</div>
+    <h2>君はどこかで<br>笑っていて。</h2>
+    <div class="hero-line"></div>
+    <p class="hero-description">
+      ここから始まる、小さな物語。
+    </p>
+    <a class="hero-button" href="#about">ENTER THE WORLD</a>
+  </div>
+</div>
 
 <main>
 
-<section id="home" class="page active">
-
-  <h2>Welcome</h2>
-
-  <div class="japanese">ようこそ、私たちの小さな世界へ。</div>
+<section class="panel" id="about">
+  <div class="section-en">ABOUT</div>
+  <h2>この場所について</h2>
+  <div class="divider"></div>
 
   <p>
-
-    この場所を訪れてくださり、ありがとうございます。
-
-    どうぞごゆっくり、館内をご覧ください。
-
+    ようこそ、お越しくださいました。
   </p>
+  <p>
+    ここは「君はどこかで笑っていて♥ＨＰ」を
+    ご紹介するための公式ホームページです。
+  </p>
+  <p>
+    この場所に込めた想いや、さまざまなコンテンツを
+    皆さまにご案内いたします。
+  </p>
+  <p>
+    どうぞ、ゆっくりとご覧ください。
+  </p>
+</section>
 
-  <div class="card">
+<section class="panel" id="contents">
+  <div class="section-en">CONTENTS</div>
+  <h2>コンテンツのご紹介</h2>
+  <div class="divider"></div>
 
-    <h3>✦ ABOUT THIS WEBSITE</h3>
+  <div class="cards">
+    <article class="content-card">
+      <div class="card-number">01</div>
+      <h3>第一のご案内</h3>
+      <p>こちらにコンテンツの説明を掲載します。</p>
+    </article>
 
-    <p>このホームページについてご紹介します。</p>
+    <article class="content-card">
+      <div class="card-number">02</div>
+      <h3>第二のご案内</h3>
+      <p>こちらにコンテンツの説明を掲載します。</p>
+    </article>
 
+    <article class="content-card">
+      <div class="card-number">03</div>
+      <h3>第三のご案内</h3>
+      <p>こちらにコンテンツの説明を掲載します。</p>
+    </article>
+
+    <article class="content-card">
+      <div class="card-number">04</div>
+      <h3>第四のご案内</h3>
+      <p>こちらにコンテンツの説明を掲載します。</p>
+    </article>
   </div>
+</section>
 
-  <div class="card">
+<section class="panel" id="guide">
+  <div class="section-en">GUIDE</div>
+  <h2>ご利用案内</h2>
+  <div class="divider"></div>
 
-    <h3>✦ INFORMATION</h3>
+  <p>
+    当サイトについてのご案内を掲載するページです。
+  </p>
 
-    <p>最新のお知らせはこちらに掲載します。</p>
-
+  <div class="notice">
+    <div class="notice-title">✦ ご案内</div>
+    <p>ご利用方法や詳細については、こちらに記載します。</p>
   </div>
-
-  <div class="small">✦ ESTATE OF OUR MEMORIES ✦</div>
-
 </section>
 
-<section id="about" class="page">
-
-  <h2>About</h2>
-
-  <div class="japanese">この場所について</div>
-
-  <p>
-
-    「君はどこかで笑っていて♥ＨＰ」へようこそ。
-
-  </p>
+<section class="panel" id="rules">
+  <div class="section-en">RULES</div>
+  <h2>ご利用上のお願い</h2>
+  <div class="divider"></div>
 
   <p>
-
-    ここにはサイトの目的や運営についての紹介を掲載します。
-
-    この場所がどんな場所なのか、ゆっくり知っていただけたら嬉しいです。
-
+    皆さまに気持ちよくご覧いただくため、
+    ご利用の際にはこちらの案内をご確認ください。
   </p>
 
-</section>
-
-<section id="contents" class="page">
-
-  <h2>Contents</h2>
-
-  <div class="japanese">コンテンツのご案内</div>
-
-  <div class="card">
-
-    <h3>✦ CONTENT 01</h3>
-
-    <p>コンテンツの紹介をここに掲載します。</p>
-
+  <div class="notice">
+    <div class="notice-title">✦ お願い</div>
+    <p>こちらに実際のルールや注意事項を記載します。</p>
   </div>
-
-  <div class="card">
-
-    <h3>✦ CONTENT 02</h3>
-
-    <p>各種サービスや活動について紹介します。</p>
-
-  </div>
-
 </section>
 
-<section id="guide" class="page">
+<section class="panel" id="contact">
+  <div class="section-en">CONTACT</div>
+  <h2>お問い合わせ</h2>
+  <div class="divider"></div>
 
-  <h2>Guide</h2>
-
-  <div class="japanese">ご利用案内</div>
-
-  <p>
-
-    このページでは、サイトの利用方法や各種案内を掲載します。
-
+  <p style="text-align:center">
+    お問い合わせについてのご案内はこちらです。
   </p>
-
-</section>
-
-<section id="rules" class="page">
-
-  <h2>Rules</h2>
-
-  <div class="japanese">利用規約・注意事項</div>
-
-  <p>
-
-    サイトをご利用いただく際のルールを掲載するページです。
-
+  <p style="text-align:center">
+    現在、お問い合わせ方法を準備中です。
   </p>
-
-</section>
-
-<section id="contact" class="page">
-
-  <h2>Contact</h2>
-
-  <div class="japanese">お問い合わせ</div>
-
-  <p>
-
-    お問い合わせ先や運営者への連絡方法を掲載します。
-
-  </p>
-
-  <p>※連絡先は公開前に設定してください。</p>
-
 </section>
 
 </main>
 
 <footer>
-
-  ✦ 君はどこかで笑っていて♥ＨＰ ✦
-
-  <p>THANK YOU FOR VISITING</p>
-
+  <div class="footer-title">君はどこかで笑っていて♥ＨＰ</div>
+  <p>✦ THANK YOU FOR VISITING ✦</p>
+  <p>© 2026 君はどこかで笑っていて♥ＨＰ</p>
 </footer>
 
-<script>
-
-function showPage(id, button) {
-
-  document.querySelectorAll('.page').forEach(page => {
-
-    page.classList.remove('active');
-
-  });
-
-  document.getElementById(id).classList.add('active');
-
-  document.querySelectorAll('nav button').forEach(btn => {
-
-    btn.classList.remove('active');
-
-  });
-
-  button.classList.add('active');
-
-  window.scrollTo({top: 0, behavior: 'smooth'});
-
-}
-
-</script>
-
 </body>
-
 </html>
