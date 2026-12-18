@@ -1,0 +1,483 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#26372f">
+
+<title>君はどこかで笑っていて♥ＨＰ</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+
+  --green: #26372f;
+
+  --gold: #c6a76b;
+
+  --cream: #f7f1e7;
+
+  --wine: #632d3b;
+
+  --text: #493c31;
+
+}
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  background: var(--green);
+
+  color: var(--cream);
+
+  font-family: "Noto Serif JP", serif;
+
+}
+
+header {
+
+  text-align: center;
+
+  padding: 35px 15px 20px;
+
+}
+
+.est {
+
+  color: var(--gold);
+
+  font-size: 11px;
+
+  letter-spacing: 4px;
+
+}
+
+h1 {
+
+  font-family: "Noto Serif JP", serif;
+
+  font-size: clamp(23px, 6vw, 35px);
+
+  font-weight: 500;
+
+  line-height: 1.8;
+
+  margin: 18px 0;
+
+}
+
+.subtitle {
+
+  font-family: "Cormorant Garamond", serif;
+
+  color: var(--gold);
+
+  letter-spacing: 4px;
+
+  font-size: 13px;
+
+}
+
+.line {
+
+  width: 85%;
+
+  max-width: 500px;
+
+  height: 1px;
+
+  background: var(--gold);
+
+  margin: 22px auto;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  padding: 0 10px 25px;
+
+}
+
+nav button {
+
+  border: 1px solid #a58b5c;
+
+  background: transparent;
+
+  color: var(--cream);
+
+  padding: 9px 14px;
+
+  font-family: "Cormorant Garamond", serif;
+
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+}
+
+nav button:hover,
+
+nav button.active {
+
+  background: var(--gold);
+
+  color: var(--green);
+
+}
+
+main {
+
+  width: 92%;
+
+  max-width: 760px;
+
+  margin: 0 auto;
+
+}
+
+.page {
+
+  display: none;
+
+  background: var(--cream);
+
+  color: var(--text);
+
+  padding: clamp(22px, 6vw, 45px);
+
+  border: 1px solid var(--gold);
+
+  outline: 1px solid var(--gold);
+
+  outline-offset: 5px;
+
+  margin-bottom: 35px;
+
+  min-height: 300px;
+
+}
+
+.page.active { display: block; }
+
+h2 {
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 32px;
+
+  font-weight: 500;
+
+  text-align: center;
+
+  color: var(--wine);
+
+  letter-spacing: 3px;
+
+  margin: 5px 0;
+
+}
+
+.japanese {
+
+  text-align: center;
+
+  font-size: 12px;
+
+  color: #88745c;
+
+  margin-bottom: 28px;
+
+}
+
+p {
+
+  line-height: 2.1;
+
+  font-size: 14px;
+
+}
+
+.card {
+
+  background: white;
+
+  border: 1px solid #ded2bf;
+
+  padding: 20px;
+
+  margin: 15px 0;
+
+}
+
+.card h3 {
+
+  font-weight: 500;
+
+  color: var(--wine);
+
+}
+
+a {
+
+  color: var(--wine);
+
+}
+
+footer {
+
+  text-align: center;
+
+  color: var(--gold);
+
+  padding: 20px 10px 35px;
+
+  font-size: 11px;
+
+  letter-spacing: 2px;
+
+}
+
+.small {
+
+  color: #88745c;
+
+  font-size: 11px;
+
+  text-align: center;
+
+}
+
+@media(max-width: 400px) {
+
+  nav button {
+
+    padding: 8px 10px;
+
+    font-size: 12px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="est">✦ OFFICIAL WEBSITE ✦</div>
+
+  <h1>君はどこかで<br>笑っていて♥ＨＰ</h1>
+
+  <div class="subtitle">A PLACE TO REMEMBER</div>
+
+  <div class="line"></div>
+
+</header>
+
+<nav>
+
+  <button class="active" onclick="showPage('home',this)">HOME</button>
+
+  <button onclick="showPage('about',this)">ABOUT</button>
+
+  <button onclick="showPage('contents',this)">CONTENTS</button>
+
+  <button onclick="showPage('guide',this)">GUIDE</button>
+
+  <button onclick="showPage('rules',this)">RULES</button>
+
+  <button onclick="showPage('contact',this)">CONTACT</button>
+
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+
+  <h2>Welcome</h2>
+
+  <div class="japanese">ようこそ、私たちの小さな世界へ。</div>
+
+  <p>
+
+    この場所を訪れてくださり、ありがとうございます。
+
+    どうぞごゆっくり、館内をご覧ください。
+
+  </p>
+
+  <div class="card">
+
+    <h3>✦ ABOUT THIS WEBSITE</h3>
+
+    <p>このホームページについてご紹介します。</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>✦ INFORMATION</h3>
+
+    <p>最新のお知らせはこちらに掲載します。</p>
+
+  </div>
+
+  <div class="small">✦ ESTATE OF OUR MEMORIES ✦</div>
+
+</section>
+
+<section id="about" class="page">
+
+  <h2>About</h2>
+
+  <div class="japanese">この場所について</div>
+
+  <p>
+
+    「君はどこかで笑っていて♥ＨＰ」へようこそ。
+
+  </p>
+
+  <p>
+
+    ここにはサイトの目的や運営についての紹介を掲載します。
+
+    この場所がどんな場所なのか、ゆっくり知っていただけたら嬉しいです。
+
+  </p>
+
+</section>
+
+<section id="contents" class="page">
+
+  <h2>Contents</h2>
+
+  <div class="japanese">コンテンツのご案内</div>
+
+  <div class="card">
+
+    <h3>✦ CONTENT 01</h3>
+
+    <p>コンテンツの紹介をここに掲載します。</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>✦ CONTENT 02</h3>
+
+    <p>各種サービスや活動について紹介します。</p>
+
+  </div>
+
+</section>
+
+<section id="guide" class="page">
+
+  <h2>Guide</h2>
+
+  <div class="japanese">ご利用案内</div>
+
+  <p>
+
+    このページでは、サイトの利用方法や各種案内を掲載します。
+
+  </p>
+
+</section>
+
+<section id="rules" class="page">
+
+  <h2>Rules</h2>
+
+  <div class="japanese">利用規約・注意事項</div>
+
+  <p>
+
+    サイトをご利用いただく際のルールを掲載するページです。
+
+  </p>
+
+</section>
+
+<section id="contact" class="page">
+
+  <h2>Contact</h2>
+
+  <div class="japanese">お問い合わせ</div>
+
+  <p>
+
+    お問い合わせ先や運営者への連絡方法を掲載します。
+
+  </p>
+
+  <p>※連絡先は公開前に設定してください。</p>
+
+</section>
+
+</main>
+
+<footer>
+
+  ✦ 君はどこかで笑っていて♥ＨＰ ✦
+
+  <p>THANK YOU FOR VISITING</p>
+
+</footer>
+
+<script>
+
+function showPage(id, button) {
+
+  document.querySelectorAll('.page').forEach(page => {
+
+    page.classList.remove('active');
+
+  });
+
+  document.getElementById(id).classList.add('active');
+
+  document.querySelectorAll('nav button').forEach(btn => {
+
+    btn.classList.remove('active');
+
+  });
+
+  button.classList.add('active');
+
+  window.scrollTo({top: 0, behavior: 'smooth'});
+
+}
+
+</script>
+
+</body>
+
+</html>
